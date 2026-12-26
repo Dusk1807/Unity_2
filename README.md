@@ -13,7 +13,7 @@ Windows warnt beim ersten Start eventuell vor einer unbekannten App, weil das Sp
 
 ## Spielen am Handy
 
-1. Unter [Klonraum 0.29-V3.8](https://github.com/Dusk1807/Unity_2/releases/tag/v0.29-V3.8) die Datei `Klonraum.apk` herunterladen. Das ist die neueste App, auch wenn „Pre-release“ daneben steht. Nötig ist Android 8 oder neuer.
+1. Unter [Klonraum 0.30](https://github.com/Dusk1807/Unity_2/releases/tag/v0.30) die Datei `Klonraum.apk` herunterladen. Das ist die neueste App, sie nennt sich 0.30-V3.8. Nötig ist Android 8 oder neuer.
 2. Die Datei öffnen. Android fragt einmal nach der Erlaubnis zum Installieren.
 3. „Klonraum“ starten.
 
@@ -21,4 +21,4 @@ Eine neue Version einfach über die alte installieren, dann bleibt der Fortschri
 
 ## Zu zweit
 
-Im Startmenü „Koop“ wählen. Einer eröffnet das Spiel, der andere gibt den Code ein. Am besten haben beide dieselbe Version.
+Im Startmenü „Koop“ wählen. Einer eröffnet das Spiel, der andere gibt den Code ein. Beide brauchen dieselbe Version.
